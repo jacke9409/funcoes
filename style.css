@@ -1,0 +1,93 @@
+/* Reset global: remove margens e paddings padrão do navegador */
+* {
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize; /* Deixa a primeira letra de cada palavra em maiúscula */
+    font-family: "Roboto", Arial, Helvetica, sans-serif;
+}
+
+body {
+    display: flex; /* Ativa o flexbox para alinhar o conteúdo */
+    min-height: 100vh; /* Ocupa no mínimo 100% da altura da tela */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    transition: background 0.5s ease; /* Faz as cores do JS mudarem suavemente em meio segundo */
+}
+
+.card {
+    width: 600px;
+    padding: 20px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra suave para dar profundidade */
+    overflow: hidden;
+    transition: 0.3s;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8); /* Fundo branco com 80% de transparência */
+    backdrop-filter: blur(5px); /* Efeito de vidro fosco no fundo */
+}
+
+/* Ajuste da Imagem (Container circular) */
+.imagem {
+    width: 250px;
+    height: 250px;
+    margin: 20px auto; /* Centraliza a div na horizontal */
+    border-radius: 50%; /* Transforma o quadrado em um círculo perfeito */
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.imagem img {
+    width: 100%; /* Garante que a imagem preencha o círculo */
+    height: 100%; 
+    object-fit: cover; /* Ajusta a imagem sem distorcer, cortando as bordas se necessário */
+}
+
+/* 2. Estilo da Caixa Motivacional */
+.alerta-motivacional {
+    background: #fff;
+    border-left: 5px solid #6a1b9a; /* Barra lateral roxa característica de citações */
+    padding: 15px;
+    margin: 15px 0;
+    font-style: italic;
+    font-weight: bold;
+    color: #4a148c;
+}
+
+/* 3. Estilo da Calculadora */
+.calc-container {
+    margin-top: 20px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.05); /* Cinza bem clarinho para destacar a seção */
+    border-radius: 8px;
+}
+
+.calc-container input {
+    width: 60px;
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.calc-container button {
+    padding: 8px 15px;
+    background-color: #6a1b9a;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer; /* Muda o ícone do mouse para a "mãozinha" */
+    font-weight: bold;
+}
+
+/* Feedback visual ao passar o mouse no botão */
+.calc-container button:hover {
+    background-color: #4a148c;
+}
+
+#resultado {
+    display: block; /* Garante que o resultado fique em uma nova linha */
+    margin-top: 10px;
+    font-weight: bold;
+    color: #333;
+}

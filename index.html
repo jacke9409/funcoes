@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"> <!-- Define a codificação de caracteres para aceitar acentos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Garante que o site seja responsivo em celulares -->
+    <title>Projeto</title>
+    <link rel="stylesheet" href="style.css"> <!-- Link para o arquivo de estilização (CSS) -->
+</head>
+<body>
+    <div class="card"> <!-- Container principal que agrupa todo o conteúdo visual -->
+        <h1 id="titulo">Painel Principal</h1>
+        
+        <!-- 1. Exibição da Temperatura: O ID 'temp' será usado pelo JS para inserir o valor dinâmico -->
+        <h2 id="temp" style="margin-top: 10px; color: #4a148c;">--°C</h2>
+        
+        <p id="mensagem">Carregando...</p> <!-- Texto dinâmico que muda conforme o horário ou status -->
+
+        <div class="imagem">
+            <img id="foto" src="" alt="imagem do periodo"> <!-- A imagem será alterada via JS (ex: sol de dia, lua de noite) -->
+        </div>
+
+        <p class="hora" id="hora"></p> <!-- Espaço reservado para mostrar o relógio em tempo real -->
+
+        <!-- 2. Caixa com Alerta Motivacional: Elemento estático para engajamento do usuário -->
+        <div class="alerta-motivacional">
+            "Seja você mesmo!"
+        </div>
+
+        <!-- 3. Calculadora no Sistema: Bloco funcional simples -->
+        <div class="calc-container">
+            <h3>🧮 Calculadora</h3>
+            <!-- Inputs do tipo number facilitam a validação de dados numéricos -->
+            <input type="number" id="v1" placeholder="0"> + 
+            <input type="number" id="v2" placeholder="0">
+            <!-- O atributo onclick chama a função 'calcular()' que deve estar no script.js -->
+            <button onclick="calcular()">Somar</button>
+            <span id="resultado"></span> <!-- Onde o valor final da soma aparecerá -->
+        </div>
+
+    </div>
+ 
+    <script src="script.js"></script> <!-- Importa a lógica do projeto; sempre ao final do body para não travar o carregamento da página -->
+</body>
+</html>
